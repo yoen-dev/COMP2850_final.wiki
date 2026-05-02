@@ -12,7 +12,7 @@ This Wiki records the main documentation for the project, including our planning
 
 Our team has four members:
 
-- Chenzhan Peng
+- Zhanpeng Chen
 - Che Lin
 - Baiyi He
 - Tengchuan Jiang
