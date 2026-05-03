@@ -8,6 +8,17 @@ The project is not only a simple calorie calculator. It is designed as a more co
 
 This Wiki records the main documentation for the project, including planning work, user research, design decisions, meeting notes, testing strategy, diagrams, and development requirements.
 
+## Wiki Contents
+
+- [Personas](Personas)
+- [Job Stories](Job-Stories)
+- [User Stories](User-Stories)
+- [Design and Development Requirements](Design-and-Development-Requirements)
+- [Wireframes and UI Changes](Wireframes-and-UI-Changes)
+- [Meeting Notes](Meeting-Notes)
+- [Retrospectives](Retrospectives)
+- [Testing Strategy](Testing-Strategy)
+
 ## Team Members
 
 Our team has four members:
@@ -46,17 +57,6 @@ These features were chosen because they support the main user journeys identifie
 The project uses HTML, CSS and JavaScript for the front-end interface. Kotlin and Spring Boot are used for the back-end server and API routes. H2 is used as the development database. Chart.js is used for chart-based visual summaries, and authentication is supported using JWT and BCrypt.
 
 GitHub was used for version control, code review and project documentation. The Wiki stores planning and design documentation, while the GitHub Project Board was used to track user stories, tasks, issues and bugs during development.
-
-## Wiki Contents
-
-- [Personas](Personas)
-- [Job Stories](Job-Stories)
-- [User Stories](User-Stories)
-- [Design and Development Requirements](Design-and-Development-Requirements)
-- [Wireframes and UI Changes](Wireframes-and-UI-Changes)
-- [Meeting Notes](Meeting-Notes)
-- [Retrospectives](Retrospectives)
-- [Testing Strategy](Testing-Strategy)
 
 The application can be run locally with:
 
