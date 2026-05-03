@@ -47,11 +47,6 @@ The project uses HTML, CSS and JavaScript for the front-end interface. Kotlin an
 
 GitHub was used for version control, code review and project documentation. The Wiki stores planning and design documentation, while the GitHub Project Board was used to track user stories, tasks, issues and bugs during development.
 
-The application can be run locally with:
-
-```bash
-./gradlew bootRun
-
 ## Wiki Contents
 
 - [Personas](Personas)
@@ -62,3 +57,8 @@ The application can be run locally with:
 - [Meeting Notes](Meeting-Notes)
 - [Retrospectives](Retrospectives)
 - [Testing Strategy](Testing-Strategy)
+
+The application can be run locally with:
+
+```bash
+./gradlew bootRun
