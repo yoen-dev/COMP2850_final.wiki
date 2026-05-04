@@ -1,16 +1,16 @@
 # Backend Testing Summary
 
-This page explains the backend testing work I completed for the NourishWell / GoodFood backend.
+This page explains the backend testing work I contributed to and expanded for the NourishWell / GoodFood backend.
 
-I worked on the backend tests because the project needed clear evidence that the main API features work, protected routes are secure, and the test suite can run automatically in GitHub Actions. I also added JaCoCo coverage so the testing work has numbers to support it.
+I mainly worked on expanding the backend tests, improving coverage, and organising the testing evidence. This was important because the project needed clear evidence that the main API features work, protected routes are secure, and the test suite can run automatically in GitHub Actions.
 
 ---
 
-## 1. What I worked on
+## 1. What I contributed
 
-The main backend testing work included:
+My main backend testing contribution included:
 
-- adding backend unit and integration tests
+- expanding backend unit and integration tests
 - adding GitHub Actions workflow evidence
 - adding controller tests for important API routes
 - adding tests for security and forbidden access
@@ -123,7 +123,7 @@ This shows that the testing was built up across multiple steps, not just added o
 
 ## 7. Areas covered by the tests
 
-The backend tests cover these areas:
+The overall backend test suite covers these areas:
 
 - authentication and login/register behaviour
 - JWT generation and validation
@@ -185,6 +185,7 @@ This is useful because role-based access is one of the most important parts of t
 ---
 
 ## 10. Main test file index
+This table lists the main backend test files in the project. Some were existing tests, and some were added or expanded as part of my backend testing contribution.
 
 | Test file / area | Purpose |
 |---|---|
@@ -305,8 +306,11 @@ I think this improves the project because it makes the backend safer, easier to 
 
 ---
 
-## 15. Useful links
+## 15. Contribution Note
 
+My main testing contribution was expanding the backend test suite and improving the testing evidence. This included adding messages and notifications controller tests, nutrition controller tests, error-path tests, client and client diary access-control tests, client branch coverage tests, NutritionService unit tests, and updating the backend testing documentation and coverage summary.
+
+## 16. Useful links
 - Backend testing file: `backend/goodfood/TESTING.md`
 - Backend tests folder: `backend/goodfood/src/test/kotlin`
 - GitHub Actions evidence: repository `Actions` tab
