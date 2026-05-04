@@ -50,7 +50,7 @@ Verify that all core features of the user profile page meet user needs, includin
 #### User Flow
 
 1. **Opening the profile page**
-   - ✅ Participant located the profile entry from the left-hand sidebar menu
+   - ✅ Participant located the profile entry from the right-hand sidebar menu
    - Time taken: 5 seconds
    - Comment: "The menu is clear — I spotted it immediately."
 
