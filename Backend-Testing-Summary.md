@@ -157,7 +157,7 @@ GitHub Actions runs the backend tests automatically when code is pushed.
 
 The latest workflow runs on the `main` branch passed successfully. This shows that the test suite works in the GitHub environment, not only on my local machine.
 
-Evidence used:
+Evidence to include in the portfolio:
 
 - GitHub Actions passing screenshot
 - latest workflow run details
