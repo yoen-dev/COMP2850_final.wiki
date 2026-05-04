@@ -1,14 +1,14 @@
 # Database and Class Diagrams
 
-This page documents the backend database structure and the main Kotlin/Spring Boot class relationships used in the NourishWell / GoodFood backend.
+This page explains the main backend database structure and the main Kotlin/Spring Boot classes used in the NourishWell / GoodFood backend.
 
-The diagrams are based on the current backend Entity classes and Controller routes. The relationships shown in the database diagram represent the logical application relationships between tables. Some relationships are stored using string IDs or emails rather than explicit JPA `@ManyToOne` mappings.
+The diagrams are based on the current Entity classes and Controller routes in the backend code. Some table relationships are logical relationships using fields such as `user_id`, `user_email`, `pro_id`, and `client_id`, rather than full JPA relationship annotations such as `@ManyToOne`.
 
 ---
 
 ## 1. Database Diagram / ER Diagram
 
-The database diagram shows the main backend tables, their key fields, and the relationships between users, diaries, recipes, plans, appointments, messages, notifications, and nutrition data.
+The database diagram shows the main tables in the backend, the key fields in each table, and how the tables connect to each other.
 
 ```mermaid
 erDiagram
@@ -172,17 +172,17 @@ erDiagram
 
 ### Database Diagram Explanation
 
-The `USERS` table is the central table in the backend. It stores both subscribers and health professionals. The `role` field separates subscribers from health professionals, and the `pro_id` field links a subscriber to their assigned professional.
+The main table is `USERS`. It stores both subscribers and health professionals. The `role` field is used to tell whether a user is a subscriber or a health professional. The `pro_id` field links a subscriber to their assigned professional.
 
-The diary and exercise tables store health tracking data for users. The recipe-related tables store recipes, favourites, comments, and ratings. Plans and appointments support the professional-client relationship. Messages and notifications support communication and system updates. The nutrition tables store food nutrition data and target guide values used by the nutrition summary, feedback, trends, and daily status features.
+The diary and exercise tables store user health tracking data. The recipe tables support recipe browsing, favourites, comments, and ratings. The plans, appointments, messages, and notifications tables support the relationship between professionals and subscribers. The nutrition tables store food nutrition values and guide targets used by the nutrition features.
 
-The application uses logical relationships such as `user_id`, `user_email`, `pro_id`, `client_id`, `sender_id`, and `receiver_id` to connect records across tables.
+The application connects records using fields such as `user_id`, `user_email`, `pro_id`, `client_id`, `sender_id`, `receiver_id`, and `recipe_id`.
 
 ---
 
 ## 2. Class Diagram / Kotlin Backend Class Diagram
 
-The class diagram shows the main Kotlin/Spring Boot backend classes and how controllers, services, repositories, stores, authentication, and notification components depend on each other.
+The class diagram shows the main backend classes and how they depend on each other.
 
 ```mermaid
 classDiagram
@@ -433,15 +433,16 @@ classDiagram
 
 ### Class Diagram Explanation
 
-The backend follows a layered Spring Boot structure.
+The backend follows a layered Spring Boot structure:
 
-- Controllers receive HTTP requests and return API responses.
-- Services contain business logic. The clearest example is `NutritionService`, which calculates nutrition summaries, feedback, trends, and daily status.
+- Controllers handle HTTP requests and return API responses.
+- Services contain the main business logic.
 - Stores and repositories handle database access.
 - Authentication is handled by `AuthController`, `AuthService`, `JwtService`, and `JwtAuthenticationFilter`.
-- Client-professional features are handled through clients, client diary, plans, appointments, messages, and notifications controllers.
+- `NutritionService` contains the main nutrition logic, including summaries, feedback, trends, and daily status.
+- Client-professional features are handled through clients, diary, plans, appointments, messages, and notifications controllers.
 - Recipe interaction features are handled through recipes, favourites, comments, and ratings controllers.
-- `NotificationPublisher` is used to publish user-facing events such as messages, plan updates, deleted plans, and unbind notifications.
-- `GlobalExceptionHandler` standardises API error responses.
+- `NotificationPublisher` is used to create user-facing notifications for events such as messages, plan changes, and unbind actions.
+- `GlobalExceptionHandler` helps keep API error responses consistent.
 
-This structure separates API routing, business logic, data access, authentication, and notification responsibilities.
+Overall, this structure separates routing, business logic, data access, authentication, and notification responsibilities.
