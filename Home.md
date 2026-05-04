@@ -61,5 +61,4 @@ GitHub was used for version control, code review and project documentation. The 
 The application can be run locally with:
 
 ```bash
-cd backend/goodfood
 ./gradlew bootRun
