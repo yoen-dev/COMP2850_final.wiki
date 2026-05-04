@@ -102,7 +102,7 @@ erDiagram
         string pro_id
         string client_id
         date date
-        string time
+        string appointment_time
         string type
         string status
         datetime created_at
