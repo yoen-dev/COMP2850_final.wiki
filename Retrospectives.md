@@ -96,20 +96,30 @@
 | Backend to prioritise core API development | ✅ Done | Backend team completed core endpoints based on Che Lin's integration document |
 | Schedule a frontend–backend integration session | ✅ Done | Integration was completed; the system now connects frontend and backend |
 | Arrange UX testing as soon as possible | ✅ Done | Che Lin organised and recorded UX testing sessions |
-| Complete remaining Wiki documentation | ✅ Done | Che Lin completed outstanding Wiki documents |
+| Complete remaining Wiki documentation | ✅ Done | Che Lin completed and expanded the Wiki documentation on 7 May |
 
 ---
 
 ### What went well
 
-- Che Lin completed all frontend–backend integration work, connecting the subscriber dashboard, food diary, professional dashboard, messaging system, and binding flow to the backend APIs; this also involved adding and modifying backend logic where necessary to ensure the system ran correctly end-to-end
-- In late April, Che Lin conducted a full frontend review and improvement pass, including a comprehensive accessibility audit and fixes to meet WCAG 2.1 AA standards, and implementation of a CSV data export system
-- Che Lin implemented a community forum feature and a subscriber–professional binding system, including additional backend API endpoints to support real-time messaging between users and professionals, recipe updates, and appointment booking
-- Che Lin added a developer changelog section to the system to record and display development updates over time
-- Che Lin completed all project documentation throughout the project, including Personas v1–v4, User Stories v1–v4, meeting notes, sprint retrospectives, design specification, and accessibility audit
-- Tengchuan Jiang uploaded a portion of the Wiki documents to GitHub; the content of these documents had been written by Che Lin in advance
+- By 16 April, Che Lin had completed all core frontend pages including the landing page, subscriber dashboard, pro dashboard, and help centre
+
+- On 27 April, Che Lin completed a major development sprint covering several significant areas:
+  - Completed all frontend–backend integration work, connecting the subscriber dashboard, food diary, professional dashboard, messaging system, and binding flow to the backend APIs; this also involved adding and modifying backend logic where necessary to ensure the system ran correctly end-to-end
+  - Implemented a community forum feature and a subscriber–professional binding system, including additional backend API endpoints to support messaging between users and professionals, recipe updates, and appointment booking
+  - Added a developer changelog section to record and display development updates over time
+  - On the same date, Tengchuan Jiang uploaded the Wiki documents to GitHub that had been written and prepared by Che Lin in advance
+
+- In late April, Che Lin conducted a full frontend accessibility audit and implemented fixes to meet WCAG 2.1 AA standards, and implemented a CSV data export system
+
+- Che Lin completed all project documentation throughout the project, including Personas v1–v4, User Stories v1–v4, meeting notes, sprint retrospectives, and design specification; these were produced incrementally across the project rather than at a single point
+
+- On 7 May, Che Lin further updated and expanded the Wiki to ensure all documentation accurately reflected the final state of the system
+
 - Tengchuan Jiang wrote an initial version of the frontend test code; Che Lin subsequently reviewed and supplemented the tests to ensure adequate coverage
+
 - Baiyi He completed most of the backend implementation; Chin Pang Chan optimised and modified backend functions; both worked together on the database structure
+
 - Che Lin completed the project poster and prepared the demo presentation structure
 
 ### What didn't go well
