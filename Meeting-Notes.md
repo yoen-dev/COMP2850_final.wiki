@@ -1,135 +1,237 @@
 # Meeting Notes
-
-This page records the main team meetings held during the NourishWell project. The notes include the main discussion points, decisions made, and action items agreed by the team. These meetings helped us organise the project, divide responsibilities, review progress, and adjust our plans during development.
+**NourishWell — Good Food & Healthy Eating — COMP2850**
 
 ---
 
-## Meeting 1 — Team Introduction and Project Overview
+## Meeting 1 — Team Introduction & Project Overview
 
-**Date:** 19 February 2025  
-**Time:** 18:00–20:00  
-**Location:** Laidlaw Library, University of Leeds  
-**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He  
-**Organised by:** Che Lin  
-**Minutes by:** Che Lin  
+**Date:** 19 February 2025, 18:00–20:00
+**Location:** Laidlaw Library, University of Leeds — Booked Meeting Room
+**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
+**Organised by:** Che Lin
+**Minutes by:** Che Lin
+
+---
 
 ### Discussion Points
 
-This was the first in-person meeting for the team. Each member introduced themselves, including their background, technical experience and general availability. This helped the team understand each member’s working style before starting development.
+**1. Team introductions**
+All four members met in person for the first time. Each member briefly introduced themselves, their background, their technical experience, and their availability outside of scheduled sessions. The meeting provided an opportunity to establish a comfortable working relationship before development began.
 
-The team then reviewed the COMP2850 project specification together. We identified the core requirements of the healthy eating application, including a food diary and nutrition tracking system for subscribers, tools for health professionals to monitor and advise clients, and a home cooking or recipe section to encourage healthy eating.
+**2. Project requirements review**
+The team read through the COMP2850 project specification together and identified the core requirements:
+- A food diary and nutritional tracking system for subscribers
+- Tools for health professionals to monitor and advise clients
+- A home cooking and recipe section to encourage healthy eating
 
-We also confirmed that the system would need to support two different user types: subscribers and health professionals. This distinction was important because it affected both the user interface and the back-end structure.
+The team confirmed that the project involves two distinct user types — subscribers and health professionals — and agreed that this distinction would need to be reflected in both the design and the backend architecture.
 
-The team briefly discussed the technology direction. At this point, the back-end was provisionally discussed in relation to Kotlin-based development, while the front-end approach was left open for further discussion.
+**3. Initial technology discussion**
+The team discussed potential technology choices. The backend direction was provisionally set as Kotlin with Ktor in line with the module materials. The frontend approach was left open for further discussion at the next meeting.
+
+**4. Communication and version control**
+The team agreed to use a group messaging platform for day-to-day communication and GitHub for all code and documentation. Che Lin agreed to set up the GitHub repository and invite all members before the next meeting.
+
+**5. Next meeting**
+The team agreed to hold a second meeting once all members had familiarised themselves further with the project requirements, at which point specific task allocation would be discussed.
+
+---
 
 ### Action Items
 
 | Action | Owner |
-|---|---|
-| Set up the GitHub repository and add all members | Che Lin |
-| Re-read the project specification individually | All |
-| Research back-end project setup | Chin Pang Chan, Baiyi He |
-| Draft an initial feature list and development allocation document | Che Lin |
+|--------|-------|
+| Set up GitHub repository and add all members | Che Lin |
+| Re-read project specification individually | All |
+| Research Kotlin/Ktor setup | Chin Pang Chan, Baiyi He |
+| Draft initial feature list and development allocation document | Che Lin |
 
 ---
 
-## Meeting 2 — Task Allocation and Development Planning
+## Meeting 2 — Task Allocation & Development Planning
 
-**Date:** 11 March 2025  
-**Time:** 16:00–18:00  
-**Location:** Online, Microsoft Teams  
-**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He  
-**Organised by:** Che Lin  
-**Minutes by:** Che Lin  
+**Date:** 11 March 2025, 16:00–18:00
+**Location:** Online (Microsoft Teams)
+**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
+**Organised by:** Che Lin
+**Minutes by:** Che Lin
+
+---
 
 ### Discussion Points
 
-The team reviewed the project specification again and started to prioritise features. We used the MoSCoW method to separate must-have features from should-have features. The must-have features were treated as the minimum version of the system, while the should-have features would be added if time allowed.
+**1. Project requirements recap**
+The team reviewed the project specification together and carried out an initial prioritisation of features using the MoSCoW method. Must features were identified as forming the minimum viable system, with Should features to be implemented if time allowed.
 
-A development allocation document was shared and discussed. The team agreed that Che Lin and Tengchuan Jiang would mainly work on the front-end pages, UI components and user interactions. Chin Pang Chan and Baiyi He would mainly focus on the back-end API, database and server logic. We also agreed that the boundaries might shift if one side needed support from the other.
+**2. Development log and task allocation**
+Che Lin shared a development allocation document prepared before the meeting, listing proposed tasks across frontend and backend. The team reviewed it together and agreed on the following division of responsibilities:
 
-The team also discussed the front-end design direction. A design proposal was presented and reviewed by the team. It was agreed that the design should support a clear, healthy-eating style and make the user journeys easy to follow.
+| Area | Responsible |
+|------|-------------|
+| Frontend (pages, UI components, interactions) | Che Lin, Tengchuan Jiang |
+| Backend (API, database, server logic) | Chin Pang Chan, Baiyi He |
+| Documentation, Wiki, requirements, evidence | Che Lin |
 
-The GitHub workflow was also discussed. The team agreed that development should take place on branches rather than directly on `main`, and that pull requests should be used before merging finished work.
+The team acknowledged that task boundaries might shift during development and agreed to communicate openly if additional support was needed in any area.
 
-### GitHub Workflow Agreed
+**3. Frontend design direction**
+The team discussed the frontend design direction together. Che Lin had prepared a design proposal drawing on several reference websites and presented it during the meeting. The team reviewed the proposal and approved the direction. Che Lin agreed to publish the finalised proposal to the group after the meeting.
 
-- Development should be done on feature branches.
-- Code should not be pushed directly to `main`.
-- Pull requests should be used before merging into `main`.
-- At least one other team member should review a pull request before it is merged.
-- Commit messages should clearly describe the change made.
+**4. GitHub workflow**
+The team agreed on the following Git conventions:
+- All development to take place on feature branches, not directly on main
+- A pull request is required to merge into main
+- At least one other team member must review a PR before it is merged
+- Commit messages should clearly describe the change made
+
+**5. Personas and User Stories review**
+Che Lin presented the initial Personas and User Stories drafted from the project brief. The team reviewed them, agreed they were a suitable starting point, and suggested a number of minor refinements. Che Lin confirmed these would be incorporated before the next meeting.
+
+**6. Timeline planning**
+The team reviewed the submission deadline of 8 May and the demo date of 11 May and agreed on a broad sprint plan:
+- Weeks 5–6: Frontend page structure and backend initialisation
+- Weeks 7–8: Feature development and frontend–backend integration
+- Weeks 9–10: Testing, UX feedback collection, and refinement
+- Week 11: Final polish, documentation, and submission preparation
+
+---
 
 ### Action Items
 
 | Action | Owner |
-|---|---|
-| Begin front-end page structure and navigation | Che Lin, Tengchuan Jiang |
-| Set up the back-end project and design the database schema | Chin Pang Chan, Baiyi He |
-| Publish the front-end design proposal to the group | Che Lin |
-| Update personas and user stories based on team feedback | Che Lin |
-| Create user story cards on the GitHub Project Board | Che Lin |
+|--------|-------|
+| Begin frontend page structure and navigation | Che Lin, Tengchuan Jiang |
+| Set up backend project and design database schema | Chin Pang Chan, Baiyi He |
+| Publish frontend design proposal to group | Che Lin |
+| Update Personas and User Stories based on team feedback | Che Lin |
+| Create User Story cards on GitHub Project Board | Che Lin |
 
 ---
 
-## Meeting 3 — Back-End Progress Check
+## Meeting 3 — Backend Progress Check
 
-**Date:** 20 March 2025  
-**Time:** 16:00–18:00  
-**Location:** Online, Microsoft Teams  
-**Attendees:** Che Lin, Chin Pang Chan, Baiyi He  
-**Organised by:** Che Lin  
-**Minutes by:** Che Lin  
+**Date:** 20 March 2025, 16:00–18:00
+**Location:** Online (Microsoft Teams)
+**Attendees:** Che Lin, Chin Pang Chan, Baiyi He
+**Organised by:** Che Lin
+**Minutes by:** Che Lin
+
+---
 
 ### Discussion Points
 
-This meeting focused mainly on back-end progress. Chin Pang Chan and Baiyi He reported that the database schema design was still in progress and that the basic project structure had been set up. However, most feature development had not fully started yet.
+**1. Backend progress update**
+Chin Pang Chan and Baiyi He reported on the current backend status. The database schema design was still in progress and the basic project structure had been set up, but actual feature development had not yet begun.
 
-Che Lin also explained the current front-end progress and discussed how the front-end and back-end should connect. The team started to identify which API endpoints should be prioritised first, especially those needed for the homepage, login and registration pages.
+**2. Frontend–backend integration discussion**
+Che Lin outlined the current state of frontend progress and discussed the basic approach to frontend–backend integration with the backend members. The team had an initial conversation about which API endpoints should be prioritised.
 
-The team agreed that the back-end should move into feature development as soon as possible so that front-end and back-end integration could begin earlier.
+**3. Next steps**
+The team agreed that the backend should begin actual feature development as soon as possible, and that the first priority after Che Lin completed the homepage and login page would be to implement the corresponding backend logic for those pages.
+
+---
 
 ### Action Items
 
 | Action | Owner |
-|---|---|
-| Continue database schema design and begin feature development | Chin Pang Chan, Baiyi He |
-| Complete homepage and login page front-end | Che Lin |
-| Prepare an integration guide for connecting front-end pages with back-end APIs | Che Lin |
+|--------|-------|
+| Progress database schema design and begin feature development | Chin Pang Chan, Baiyi He |
+| Complete homepage and login page frontend and publish integration guide | Che Lin |
 
 ---
 
-## Meeting 4 — Front-End Design Review and Feature Scope
+## Meeting 4 — Frontend Design Conflict Resolution & Feature Scope
 
-**Date:** 22 March 2025  
-**Time:** 16:00–18:00  
-**Location:** Online, Microsoft Teams  
-**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He  
-**Organised by:** Che Lin  
-**Minutes by:** Che Lin  
+**Date:** 22 March 2025, 16:00–18:00
+**Location:** Online (Microsoft Teams)
+**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
+**Organised by:** Che Lin
+**Minutes by:** Che Lin
+
+---
 
 ### Discussion Points
 
-This meeting focused on front-end design and feature scope. After the earlier design discussion, another design proposal was produced, so the team reviewed the two approaches side by side. The main differences were visual style, component complexity and how clearly each design matched the personas and project requirements.
+**1. Frontend design review**
+Following Meeting 2, Tengchuan Jiang had produced a separate design proposal that diverged significantly from the direction the team had already agreed on. This meeting was called to formally review both designs side by side.
 
-The team compared the designs against the marking criteria and the personas. The agreed direction was to use a typography-led design with a teal and neutral colour palette, custom cards, sidebar navigation and clear dashboard-style components. The team felt this approach better supported the user needs, especially for users who needed quick visual feedback and simple navigation.
+The key differences identified were:
 
-The team also discussed additional features that could be included if the core features were achievable. These included exercise logging, recipe comparison, a meal planner, onboarding guidance, personal settings, appointment management, per-client meal plan editing and client health analytics.
+| Aspect | Che Lin's approach | Tengchuan Jiang's approach |
+|--------|-------------------|---------------------------|
+| Visual style | Typography-led, teal and neutral palette, serif headings | Simpler layout, lighter overall style |
+| Component complexity | Custom cards, sidebar navigation, donut chart dashboard | More basic component structure |
+| Alignment with Personas | Icon-driven, low data density, tailored to Rose and Sarah's use cases | Less explicitly mapped to Persona constraints |
+
+**2. Design decision**
+The team evaluated both approaches against the project marking criteria and the Personas. Che Lin shared the relevant sections of the marking criteria during the discussion to support the evaluation.
+
+Key considerations:
+- Rose requires a simple, icon-driven interface with no complex data charts
+- Sarah needs visual feedback that can be understood quickly during a busy day
+- Dr. Okafor needs to manage multiple clients efficiently from a single view
+- The marking criteria explicitly references an "accessible-first UI" and "consistent wording, formatting, and attention to detail"
+
+Following discussion, the team agreed that Che Lin's design addressed these requirements more effectively.
+
+**Decision:** The team agreed to adopt Che Lin's design as the basis for all frontend development. Tengchuan Jiang agreed with the decision.
+
+**3. Extended feature scope**
+With the Must features confirmed as achievable, the team discussed additional features worth including. The following were agreed as Should priority:
+
+- Exercise logging alongside the food diary
+- Recipe comparison tool (up to 4 recipes side by side)
+- Meal planner based on a daily calorie budget
+- Onboarding guide for first-time users
+- Personal settings page
+- Health professional: appointment management
+- Health professional: per-client meal plan editing
+- Health professional: client health analytics (BMI, health scores)
+
+**4. Documentation responsibilities confirmed**
+The team reconfirmed that Che Lin is responsible for all documentation including Personas, User Stories, meeting notes, design specification, and ongoing GitHub Wiki maintenance.
+
+---
 
 ### Action Items
 
 | Action | Owner |
-|---|---|
-| Continue front-end development using the agreed design direction | Che Lin |
-| Update user stories to include extended features | Che Lin |
-| Update the design specification document | Che Lin |
-| Continue back-end schema and API development | Chin Pang Chan, Baiyi He |
+|--------|-------|
+| Proceed with frontend development using agreed design | Che Lin |
+| Update User Stories v2 to include extended features | Che Lin |
+| Update design specification document | Che Lin |
+| Continue backend schema and API development | Chin Pang Chan, Baiyi He |
+## Meeting 5 — Pre-Submission Final Check
+
+**Date:** 6 May 2025, 20:00–21:00
+**Location:** Online (Microsoft Teams)
+**Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
+**Organised by:** Che Lin
+**Minutes by:** Che Lin
 
 ---
 
-## Reflection on Meetings
+### Discussion Points
 
-The meetings helped the team move from early planning to clearer task allocation and implementation. The first meetings were useful for understanding the project requirements and deciding who would work on each area. Later meetings became more focused on integration, design consistency and feature scope.
+**1. Final submission checklist**
+The team reviewed outstanding items before the 8 May deadline. Each member confirmed the status of their assigned work. The team went through the main submission requirements — codebase, Wiki documentation, and poster — to confirm nothing had been missed.
 
-One issue that appeared during the project was that front-end and back-end progress did not always move at the same speed. Because of this, the team needed to communicate regularly to make sure the pages, API routes and database work could still connect properly. In future projects, it would be useful to record progress more consistently after each meeting and link action items directly to the GitHub Project Board.
+**2. Poster completion**
+Che Lin confirmed that the project poster had been completed and was ready for submission to Gradescope. The poster covers the system overview, key features, target users, and main design decisions.
+
+**3. Demo preparation**
+Che Lin presented a draft demo structure based on the four personas and their key job stories. The team discussed the planned order of the demonstration and agreed on which features to highlight for each persona. The team also discussed likely questions from staff and how to respond to them.
+
+**4. Final actions confirmed**
+The team agreed on the remaining tasks before the deadline and confirmed who was responsible for each item.
+
+---
+
+### Action Items
+
+| Action | Owner |
+|--------|-------|
+| Submit poster PDF to Gradescope | Che Lin |
+| Make final commits and push to main branch | All |
+| Complete individual reflections on Gradescope | All |
+| Prepare for in-person demo on 11 May | All |
