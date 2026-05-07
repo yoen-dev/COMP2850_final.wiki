@@ -27,9 +27,7 @@
 - Although the team had approved Che Lin's design direction at the 11 March meeting, Tengchuan Jiang subsequently produced a separate design proposal that diverged significantly from the agreed direction, creating a conflict that required an additional meeting to resolve
 - Because the frontend direction was unresolved for an extended period, the backend team was also unable to make meaningful progress, creating a dependency chain that stalled overall development
 - Team communication was not proactive enough — messages were slow to receive replies and task progress lacked transparency
-- Coordination and progress-tracking work was not evenly 
-distributed across the team, which placed uneven pressure 
-on one member throughout the sprint
+- Coordination and progress-tracking work was unevenly distributed across the team throughout the sprint
 
 ### What to change — Sprint 2 actions
 
@@ -79,6 +77,9 @@ on one member throughout the sprint
 - **Schedule a frontend–backend integration session:** A specific date for integration work should be agreed to ensure a functional connected version is available before the submission deadline
 - **Arrange UX testing as soon as possible:** Che Lin will organise user testing sessions, collect and record feedback, and use the findings to support the documentation evidence chain
 - **Complete remaining Wiki documentation:** Che Lin will continue to finalise outstanding documents including the security strategy, Git conventions, and accessibility audit report
+
+---
+
 ## Final Retrospective
 
 **Date:** 7 May 2025
@@ -101,7 +102,10 @@ on one member throughout the sprint
 
 ### What went well
 
-- Che Lin completed all frontend–backend integration work, connecting the subscriber dashboard, food diary, professional dashboard, messaging system, and binding flow to the backend APIs
+- Che Lin completed all frontend–backend integration work, connecting the subscriber dashboard, food diary, professional dashboard, messaging system, and binding flow to the backend APIs; this also involved adding and modifying backend logic where necessary to ensure the system ran correctly end-to-end
+- In late April, Che Lin conducted a full frontend review and improvement pass, including a comprehensive accessibility audit and fixes to meet WCAG 2.1 AA standards, and implementation of a CSV data export system
+- Che Lin implemented a community forum feature and a subscriber–professional binding system, including additional backend API endpoints to support real-time messaging between users and professionals, recipe updates, and appointment booking
+- Che Lin added a developer changelog section to the system to record and display development updates over time
 - Che Lin completed all project documentation throughout the project, including Personas v1–v4, User Stories v1–v4, meeting notes, sprint retrospectives, design specification, and accessibility audit
 - Tengchuan Jiang uploaded a portion of the Wiki documents to GitHub; the content of these documents had been written by Che Lin in advance
 - Tengchuan Jiang wrote an initial version of the frontend test code; Che Lin subsequently reviewed and supplemented the tests to ensure adequate coverage
@@ -112,7 +116,7 @@ on one member throughout the sprint
 
 - Documentation and testing evidence could have been collected more consistently throughout the project rather than being concentrated near the final stage
 - Frontend and backend integration happened later than planned, which left less time for final testing of the connected system
-- Task coordination continued to rely heavily on Che Lin throughout the project
+- Task coordination continued to rely heavily on one team member throughout the project
 
 ### Lessons learned
 
