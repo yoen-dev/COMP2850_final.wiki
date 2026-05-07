@@ -27,7 +27,9 @@
 - Although the team had approved Che Lin's design direction at the 11 March meeting, Tengchuan Jiang subsequently produced a separate design proposal that diverged significantly from the agreed direction, creating a conflict that required an additional meeting to resolve
 - Because the frontend direction was unresolved for an extended period, the backend team was also unable to make meaningful progress, creating a dependency chain that stalled overall development
 - Team communication was not proactive enough — messages were slow to receive replies and task progress lacked transparency
-- Che Lin should have been more assertive in driving team progress earlier; much of the coordination work was self-initiated rather than distributed across the team
+- Coordination and progress-tracking work was not evenly 
+distributed across the team, which placed uneven pressure 
+on one member throughout the sprint
 
 ### What to change — Sprint 2 actions
 
