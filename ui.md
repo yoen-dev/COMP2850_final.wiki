@@ -185,20 +185,19 @@ After Che Lin had successfully consolidated the three-page design into a single 
 On the evening of 22 March, Tengchuan Jiang shared a set of hand-drawn wireframes in the team group chat proposing a different design direction:
 
 **Jiang's proposed wireframes:**
-<img src="https://github.com/user-attachments/assets/afef5cf7-3e97-4e12-87de-cfcf4bfe94e6" width="600" alt="Jiang's Recipe Page Wireframe" />
+<img src="https://github.com/user-attachments/assets/069da719-1cf3-4c37-bec1-14e72107ee2c" width="700" alt="Jiang's Recipe Page Wireframe" />
 
-<img src="https://github.com/user-attachments/assets/40215db2-3b93-417d-bbfe-92c6d95ed3fa" width="600" alt="Jiang's Login Page Wireframe" />
+<img src="https://github.com/user-attachments/assets/ece4058c-747b-42ef-80fc-2bf3b3ef18ab" width="700" alt="Jiang's Login Page Wireframe" />
 
-<img src="https://github.com/user-attachments/assets/89475ce5-b974-4186-b3a0-40f38197828c" width="600" alt="Jiang's Recipe Card Layout - Version 1" />
+<img src="https://github.com/user-attachments/assets/dc89f9c9-b17e-49ad-9fcf-131b4416f15c" width="700" alt="Jiang's Recipe Card Layout - Version 1" />
 
-<img src="https://github.com/user-attachments/assets/ecdb852b-05cb-4d20-9e42-e77885603684" width="600" alt="Jiang's Meal Planner Wireframe - Version 1" />
+<img src="https://github.com/user-attachments/assets/ac38442f-9424-45ba-86ff-5d52043ca287" width="700" alt="Jiang's Meal Planner Wireframe - Version 1" />
 
-<img src="https://github.com/user-attachments/assets/8a7fb03c-9a90-41cf-b28e-2bd0d6c0bc0a" width="600" alt="Jiang's Meal Planner Wireframe - Version 2" />
+<img src="https://github.com/user-attachments/assets/93b027e4-d397-4063-9274-34027a26c5c5" width="700" alt="Jiang's Meal Planner Wireframe - Version 2" />
 
-<img src="https://github.com/user-attachments/assets/f7718ddc-8b03-40f3-b054-a68c6cd18f61" width="600" alt="Jiang's Recipe Card Layout - Version 2" />
+<img src="https://github.com/user-attachments/assets/55cab491-a1d2-481b-ac49-05ef091b95fe" width="700" alt="Jiang's Recipe Card Layout - Version 2" />
 
-<img src="https://github.com/user-attachments/assets/2bbb5e1a-5d06-46c1-8e06-aef77729854d" width="600" alt="Jiang's Personal Details Page Wireframe" />
-
+<img src="https://github.com/user-attachments/assets/adf75d1c-4da5-4d6f-a5e7-299ecd8030e9" width="700" alt="Jiang's Personal Details Page Wireframe" />
 **Jiang's proposed features:**
 - Separate recipe submission page ("Submit Your Healthy Food")
 - Different login page layout with simpler structure
