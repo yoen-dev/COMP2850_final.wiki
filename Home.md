@@ -18,6 +18,7 @@ This Wiki records the main documentation for the project, including planning wor
 
 ### Design and Testing
 - [Wireframes and UI Changes](Wireframes-and-UI-Changes)
+- [Testing Strategy](Testing-Strategy)
 - [Testing - Backend (Integration & Unit)](Testing---Backend-(Integration-&-Unit))
 - [Testing - Frontend (Playwright & Accessibility)](Testing---Frontend-(Playwright-&-Accessibility))
 - [UX Test Record - UP-001](UX-Test-Record--UP-001)
