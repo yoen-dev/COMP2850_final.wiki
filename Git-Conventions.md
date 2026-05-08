@@ -17,10 +17,13 @@ The team used a feature branch workflow:
 ### Branch Naming
 
 Feature branches should use descriptive names:
+
+```
 feature/food-diary
 feature/recipe-search
 feature/professional-dashboard
 bugfix/login-validation
+```
 ---
 
 ## Workflow
