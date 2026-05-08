@@ -253,7 +253,7 @@ Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the s
 
 ### Dashboard Wireframe
 
-<img width="2360" height="1640" alt="未命名作品 4" src="https://github.com/user-attachments/assets/27c34057-219c-4c67-8e55-08b50286e044" />
+<img width="700" alt="未命名作品 4" src="https://github.com/user-attachments/assets/27c34057-219c-4c67-8e55-08b50286e044" />
 
 
 **Key features illustrated:**
@@ -265,7 +265,7 @@ Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the s
 
 ### Meal Plan Wireframe
 
-<img width="2360" height="1640" alt="未命名作品 2" src="https://github.com/user-attachments/assets/daa37838-4d6e-4bb5-8a68-2666bdf7cc7d" />
+<img width="700" alt="未命名作品 2" src="https://github.com/user-attachments/assets/daa37838-4d6e-4bb5-8a68-2666bdf7cc7d" />
 
 **Key features illustrated:**
 - Daily meal structure (Breakfast, Lunch, Dinner)
