@@ -247,3 +247,40 @@ The team decided to proceed with Che Lin's consolidated single-page design for t
 
 
 ---
+## Subscriber Dashboard Wireframes (22 March 2025 — Before Meeting 3)
+
+Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the subscriber dashboard and key user features to facilitate discussion during the meeting.
+
+### Dashboard Wireframe
+
+<img width="2360" height="1640" alt="未命名作品 4" src="https://github.com/user-attachments/assets/27c34057-219c-4c67-8e55-08b50286e044" />
+
+
+**Key features illustrated:**
+- Sidebar navigation (Record today, Recipe, Plan)
+- Central calorie display (1920 kcal today)
+- Weight/exercise analysis chart
+- Quick action cards (Food, Sport)
+- User menu (Personal details, Preferences, Log out)
+
+### Meal Plan Wireframe
+
+<img width="2360" height="1640" alt="未命名作品 2" src="https://github.com/user-attachments/assets/daa37838-4d6e-4bb5-8a68-2666bdf7cc7d" />
+
+**Key features illustrated:**
+- Daily meal structure (Breakfast, Lunch, Dinner)
+- Meal slot placeholders (three circles per meal)
+- "Ca charge" button for adding meals
+
+### Recipe Page Wireframe
+
+<img width="2360" height="1640" alt="未命名作品 3" src="https://github.com/user-attachments/assets/cf44f523-9a5c-4f2f-a754-823af2bc6910" />
+
+**Key features illustrated:**
+- Search bar at the top
+- Recipe card grid layout
+- Photo placeholders for each recipe
+
+These simple sketches helped the team visualize the subscriber user journey and discuss the core functionality before the design conflict with Jiang's wireframes arose later that evening.
+
+---
