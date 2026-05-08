@@ -274,7 +274,7 @@ Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the s
 
 ### Recipe Page Wireframe
 
-<img width="2360" height="1640" alt="未命名作品 3" src="https://github.com/user-attachments/assets/cf44f523-9a5c-4f2f-a754-823af2bc6910" />
+<img width="700" alt="未命名作品 3" src="https://github.com/user-attachments/assets/cf44f523-9a5c-4f2f-a754-823af2bc6910" />
 
 **Key features illustrated:**
 - Search bar at the top
@@ -316,7 +316,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 
 #### Record Today Page
 
-<img width="1463" height="840" alt="截屏2026-05-08 05 16 23" src="https://github.com/user-attachments/assets/b108e633-ea91-4618-b6f0-425826af5153" />
+<img width="700" alt="截屏2026-05-08 05 16 23" src="https://github.com/user-attachments/assets/b108e633-ea91-4618-b6f0-425826af5153" />
 
 **Implementation features:**
 - Daily food and exercise logging interface
@@ -326,7 +326,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 
 #### Recipe Page
 
-<img width="1466" height="836" alt="截屏2026-05-08 05 16 44" src="https://github.com/user-attachments/assets/d1dd65ac-c146-43c4-8a50-3f43ac0857fb" />
+<img width="700" alt="截屏2026-05-08 05 16 44" src="https://github.com/user-attachments/assets/d1dd65ac-c146-43c4-8a50-3f43ac0857fb" />
 
 **Implementation features:**
 - Searchable recipe grid layout
@@ -336,7 +336,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 
 #### Favourites Page
 
-<img width="1470" height="840" alt="截屏2026-05-08 05 17 00" src="https://github.com/user-attachments/assets/ce9abfb3-7879-48d0-91b4-7752785ac83a" />
+<img width="700" alt="截屏2026-05-08 05 17 00" src="https://github.com/user-attachments/assets/ce9abfb3-7879-48d0-91b4-7752785ac83a" />
 
 **Implementation features:**
 - Saved recipes display with star ratings
@@ -346,7 +346,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 
 #### Recipe Compare Page
 
-<img width="1467" height="779" alt="截屏2026-05-08 05 17 18" src="https://github.com/user-attachments/assets/5d691933-0c1c-4800-b21f-e95d89b605db" />
+<img width="700" alt="截屏2026-05-08 05 17 18" src="https://github.com/user-attachments/assets/5d691933-0c1c-4800-b21f-e95d89b605db" />
 
 
 **Implementation features:**
@@ -357,7 +357,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 
 #### Meal Planner Page
 
-<img width="1470" height="781" alt="截屏2026-05-08 05 17 34" src="https://github.com/user-attachments/assets/1c0f4349-fa48-4650-a9c9-eb634e13ae39" />
+<img width="700" alt="截屏2026-05-08 05 17 34" src="https://github.com/user-attachments/assets/1c0f4349-fa48-4650-a9c9-eb634e13ae39" />
 
 **Implementation features:**
 - Weekly meal planning interface
@@ -377,7 +377,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品" src="https://github.com/user-attachments/assets/0a93acbf-ba0a-4cc1-903c-9a405c8ca491" />
+<img width="700" alt="未命名作品" src="https://github.com/user-attachments/assets/0a93acbf-ba0a-4cc1-903c-9a405c8ca491" />
 
 **Key features illustrated:**
 - Client list with status indicators
@@ -387,7 +387,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1467" height="838" alt="截屏2026-05-08 05 34 28" src="https://github.com/user-attachments/assets/f7f295b9-19b7-4f8f-b07d-3b01edc5f437" />
+<img width="700" alt="截屏2026-05-08 05 34 28" src="https://github.com/user-attachments/assets/f7f295b9-19b7-4f8f-b07d-3b01edc5f437" />
 
 **Implementation features:**
 - Client list showing goal, average kcal, protein, exercise frequency, and status
@@ -402,7 +402,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 2" src="https://github.com/user-attachments/assets/b4d843db-d6c2-4810-94d1-adf3e72deacd" />
+<img width="700" alt="未命名作品 2" src="https://github.com/user-attachments/assets/b4d843db-d6c2-4810-94d1-adf3e72deacd" />
 
 **Key features illustrated:**
 - Client profile information
@@ -412,7 +412,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1468" height="838" alt="截屏2026-05-08 05 35 22" src="https://github.com/user-attachments/assets/f1cd1448-cfe5-4dd4-8537-95945e48de30" />
+<img width="700" alt="截屏2026-05-08 05 35 22" src="https://github.com/user-attachments/assets/f1cd1448-cfe5-4dd4-8537-95945e48de30" />
 
 **Implementation features:**
 - Client header with key stats (62kg, 165cm, Weight loss goal, Age 29)
@@ -430,7 +430,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 3" src="https://github.com/user-attachments/assets/0addcf46-c59f-436c-b640-a109a0b6b85a" />
+<img width="700" alt="未命名作品 3" src="https://github.com/user-attachments/assets/0addcf46-c59f-436c-b640-a109a0b6b85a" />
 
 **Key features illustrated:**
 - Chat interface with message bubbles
@@ -440,7 +440,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1466" height="836" alt="截屏2026-05-08 06 01 53" src="https://github.com/user-attachments/assets/b43d77b7-5eac-4565-9037-772a6a6ebb53" />
+<img width="700" alt="截屏2026-05-08 06 01 53" src="https://github.com/user-attachments/assets/b43d77b7-5eac-4565-9037-772a6a6ebb53" />
 
 **Implementation features:**
 - Private chat channel between professional and client
@@ -455,7 +455,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 5" src="https://github.com/user-attachments/assets/10486c50-5745-4e13-8061-1c7653a0e52a" />
+<img width="700" alt="未命名作品 5" src="https://github.com/user-attachments/assets/10486c50-5745-4e13-8061-1c7653a0e52a" />
 
 **Key features illustrated:**
 - Weekly meal plan layout
@@ -465,7 +465,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1466" height="826" alt="截屏2026-05-08 06 04 16" src="https://github.com/user-attachments/assets/97a40538-05c7-46de-b3b1-0eced5ba031f" />
+<img width="700" alt="截屏2026-05-08 06 04 16" src="https://github.com/user-attachments/assets/97a40538-05c7-46de-b3b1-0eced5ba031f" />
 
 **Implementation features:**
 - Weekly Meal Plan section with daily meals (MON-SUN): Oats+banana, Chicken salad, Grilled salmon, etc.
@@ -480,7 +480,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 4" src="https://github.com/user-attachments/assets/986c2982-31d5-456c-8ba5-3d2b59744dcc" />
+<img width="700" alt="未命名作品 4" src="https://github.com/user-attachments/assets/986c2982-31d5-456c-8ba5-3d2b59744dcc" />
 
 **Key features illustrated:**
 - Upcoming appointments list
@@ -490,7 +490,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1470" height="840" alt="截屏2026-05-08 06 03 27" src="https://github.com/user-attachments/assets/ab7f51b1-3447-4d71-bbde-b328f167af8a" />
+<img width="700" alt="截屏2026-05-08 06 03 27" src="https://github.com/user-attachments/assets/ab7f51b1-3447-4d71-bbde-b328f167af8a" />
 
 **Implementation features:**
 - Upcoming Appointments section showing scheduled sessions with time, client name, type, and status (Confirmed/Pending)
@@ -503,7 +503,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 6" src="https://github.com/user-attachments/assets/2a914efc-bdb7-4924-aadb-57a2b8e827b5" />
+<img width="700" alt="未命名作品 6" src="https://github.com/user-attachments/assets/2a914efc-bdb7-4924-aadb-57a2b8e827b5" />
 
 **Key features illustrated:**
 - Search functionality
@@ -512,7 +512,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1469" height="838" alt="截屏2026-05-08 05 36 05" src="https://github.com/user-attachments/assets/8f8d85df-9143-4fd8-bb18-266004c5f297" />
+<img width="700" alt="截屏2026-05-08 05 36 05" src="https://github.com/user-attachments/assets/8f8d85df-9143-4fd8-bb18-266004c5f297" />
 
 **Implementation features:**
 - "Pro Q&A" branded heading
@@ -527,7 +527,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 7" src="https://github.com/user-attachments/assets/deae976e-35f4-4c99-a5b1-aa970f49b266" />
+<img width="700" alt="未命名作品 7" src="https://github.com/user-attachments/assets/deae976e-35f4-4c99-a5b1-aa970f49b266" />
 
 **Key features illustrated:**
 - Search functionality
@@ -536,7 +536,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1468" height="839" alt="截屏2026-05-08 05 36 24" src="https://github.com/user-attachments/assets/d8563804-bb78-4676-974e-7d9d98585f32" />
+<img width="700" alt="截屏2026-05-08 05 36 24" src="https://github.com/user-attachments/assets/d8563804-bb78-4676-974e-7d9d98585f32" />
 
 **Implementation features:**
 - "How can we help you?" branded heading
@@ -553,7 +553,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 8" src="https://github.com/user-attachments/assets/b932a63b-3beb-49d4-b4c0-b74a21382628" />
+<img width="700" alt="未命名作品 8" src="https://github.com/user-attachments/assets/b932a63b-3beb-49d4-b4c0-b74a21382628" />
 
 **Key features illustrated:**
 - Step-by-step profile setup for subscribers
@@ -564,7 +564,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1464" height="828" alt="截屏2026-05-08 06 13 25" src="https://github.com/user-attachments/assets/9475024b-946b-41d3-ad97-c714185f4b38" />
+<img width="700" alt="截屏2026-05-08 06 13 25" src="https://github.com/user-attachments/assets/9475024b-946b-41d3-ad97-c714185f4b38" />
 
 **Implementation features:**
 - Welcome screen for new subscribers
@@ -579,7 +579,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品 9" src="https://github.com/user-attachments/assets/9182a99c-2841-4be5-b874-17b5769acc3c" />
+<img width="700" alt="未命名作品 9" src="https://github.com/user-attachments/assets/9182a99c-2841-4be5-b874-17b5769acc3c" />
 
 **Key features illustrated:**
 - Step-by-step setup for health professionals
@@ -589,7 +589,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-<img width="1470" height="829" alt="截屏2026-05-08 06 19 55" src="https://github.com/user-attachments/assets/dca9ecb5-dd04-417e-aba6-ab721bf9fd2f" />
+<img width="700" alt="截屏2026-05-08 06 19 55" src="https://github.com/user-attachments/assets/dca9ecb5-dd04-417e-aba6-ab721bf9fd2f" />
 
 **Implementation features:**
 - Welcome screen for new professionals
