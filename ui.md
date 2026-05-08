@@ -118,13 +118,13 @@ After completing the landing page and login interface, Che Lin designed and impl
 
 **Subscriber registration wireframe:**
 
-<img src="https://github.com/user-attachments/assets/ad8864a3-e004-441e-a67d-e0cc02bda76e" width="600" alt="Subscriber Registration Wireframe" />
+<img src="https://github.com/user-attachments/assets/0443b45d-96c6-4d2a-9c80-5cbb05adc4f5" width="600" alt="Professional Registration Wireframe" />
 
 This sketch shows the standard registration flow for subscriber users without the professional license field.
 
 **Professional registration wireframe:**
 
-<img src="https://github.com/user-attachments/assets/0443b45d-96c6-4d2a-9c80-5cbb05adc4f5" width="600" alt="Professional Registration Wireframe" />
+<img src="https://github.com/user-attachments/assets/ad8864a3-e004-441e-a67d-e0cc02bda76e" width="600" alt="Subscriber Registration Wireframe" />
 
 This sketch includes the additional Professional Licence Number field that appears when the Professional role is selected.
 
