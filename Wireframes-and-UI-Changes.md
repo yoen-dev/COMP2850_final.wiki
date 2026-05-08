@@ -1,4 +1,4 @@
-## Initial Wireframes and Implementation (Week 4 — 12 March 2025)
+## Initial Wireframes and Implementation (Week 4 — 12 March 2026)
 
 On 12 March 2025, the first wireframes were created and immediately implemented in HTML. The hand-drawn sketches established the basic layout, and the initial HTML versions brought those designs to life with simple styling. After reviewing the initial implementation, Che Lin identified accessibility issues with color contrast and revised the design on the same day.
 
@@ -79,7 +79,7 @@ Matching the landing page improvements, the login interface needed higher contra
 
 ---
 
-## Further Refinement — Alignment with Original Vision (19 March 2025)
+## Further Refinement — Alignment with Original Vision (19 March 2026)
 
 After the initial accessibility improvements, Che Lin revisited the original wireframe sketches and noticed the implementation had diverged from the hand-drawn concept. On 19 March, a further revision was made to better align with the original design vision.
 
@@ -110,7 +110,7 @@ This revision brought the implementation back in line with the original wirefram
 
 ---
 
-## Registration Page Design and Multi-Page Integration (22 March 2025)
+## Registration Page Design and Multi-Page Integration (22 March 2026)
 
 After completing the landing page and login interface, Che Lin designed and implemented the registration page to allow new users to create accounts and select their role (subscriber or professional).
 
@@ -176,7 +176,7 @@ On 22 March 2025, Che Lin consolidated the three separate HTML files (landing pa
 - Shared JavaScript functions for validation and API calls
 
 ---
-## Design Conflict and Resolution (22 March 2025 — Evening)
+## Design Conflict and Resolution (22 March 2026 — Evening)
 
 After Che Lin had successfully consolidated the three-page design into a single HTML file with JavaScript-based page switching, a design conflict arose the same evening.
 
@@ -235,7 +235,7 @@ Che Lin attempted to discuss the issues with Jiang in the team chat on the eveni
 **No response was received from Jiang after the assessment criteria documentation was provided (02:40, 23 March 2025).**
 ### Final Decision
 
-**Decision recorded in Meeting Notes (Meeting 4 — 24 March 2025):**
+**Decision recorded in Meeting Notes (Meeting 4 — 24 March 2026):**
 
 The team decided to proceed with Che Lin's consolidated single-page design for the following reasons:
 
@@ -247,7 +247,7 @@ The team decided to proceed with Che Lin's consolidated single-page design for t
 
 
 ---
-## Subscriber Dashboard Wireframes (22 March 2025 — Before Meeting 3)
+## Subscriber Dashboard Wireframes (22 March 2026 — Before Meeting 3)
 
 Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the subscriber dashboard and key user features to facilitate discussion during the meeting.
 
@@ -283,7 +283,7 @@ Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the s
 
 These simple sketches helped the team visualize the subscriber user journey 
 ---
-## Additional Features and HTML Implementation (26 March 2025)
+## Additional Features and HTML Implementation (26 March 2026)
 
 Following the design decisions made in Meeting 3 on 22 March, Che Lin expanded the subscriber interface wireframes to include two additional features: Favourites and Recipe Compare.
 
@@ -310,7 +310,7 @@ These features directly addressed Marco's persona needs — he needed a way to s
 
 ---
 
-### HTML Implementation (26 March 2025)
+### HTML Implementation (26 March 2026)
 
 On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the complete subscriber user journey to life.
 
@@ -369,7 +369,7 @@ On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the
 These five HTML pages established the complete subscriber user journey and provided a foundation for backend integration in the following weeks. The consistent sidebar navigation and user menu created a cohesive experience across all pages.
 
 ---
-## Frontend Development Completion (26 March - 15 April 2025)
+## Frontend Development Completion (26 March - 15 April 2026)
 
 After completing the initial subscriber interface on 26 March, Che Lin continued frontend development, adding the professional dashboard, help centres for both user types, and onboarding flows for new users. All frontend work was completed by 15 April.
 
