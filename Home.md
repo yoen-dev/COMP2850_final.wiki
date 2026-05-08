@@ -17,6 +17,8 @@ This Wiki records the main documentation for the project, including planning wor
 - [Design and Development Requirements](Design-and-Development-Requirements)
 
 ### Design and Testing
+- [Design Specification](Design-Specification)
+- [Backend API Documentation](Backend-API-Documentation)
 - [Wireframes and UI Changes](Wireframes-and-UI-Changes)
 - [Testing Strategy](Testing-Strategy)
 - [Testing - Backend (Integration & Unit)](Testing---Backend-(Integration-&-Unit))
