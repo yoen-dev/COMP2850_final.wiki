@@ -176,3 +176,79 @@ On 22 March 2025, Che Lin consolidated the three separate HTML files (landing pa
 - Shared JavaScript functions for validation and API calls
 
 ---
+## Design Conflict and Resolution (22 March 2025 — Evening)
+
+After Che Lin had successfully consolidated the three-page design into a single HTML file with JavaScript-based page switching, a design conflict arose the same evening.
+
+### The Conflict
+
+On the evening of 22 March, Tengchuan Jiang shared a set of hand-drawn wireframes in the team group chat proposing a different design direction:
+
+**Jiang's proposed wireframes:**
+<img src="https://github.com/user-attachments/assets/afef5cf7-3e97-4e12-87de-cfcf4bfe94e6" width="600" alt="Jiang's Recipe Page Wireframe" />
+
+<img src="https://github.com/user-attachments/assets/40215db2-3b93-417d-bbfe-92c6d95ed3fa" width="600" alt="Jiang's Login Page Wireframe" />
+
+<img src="https://github.com/user-attachments/assets/89475ce5-b974-4186-b3a0-40f38197828c" width="600" alt="Jiang's Recipe Card Layout - Version 1" />
+
+<img src="https://github.com/user-attachments/assets/ecdb852b-05cb-4d20-9e42-e77885603684" width="600" alt="Jiang's Meal Planner Wireframe - Version 1" />
+
+<img src="https://github.com/user-attachments/assets/8a7fb03c-9a90-41cf-b28e-2bd0d6c0bc0a" width="600" alt="Jiang's Meal Planner Wireframe - Version 2" />
+
+<img src="https://github.com/user-attachments/assets/f7718ddc-8b03-40f3-b054-a68c6cd18f61" width="600" alt="Jiang's Recipe Card Layout - Version 2" />
+
+<img src="https://github.com/user-attachments/assets/2bbb5e1a-5d06-46c1-8e06-aef77729854d" width="600" alt="Jiang's Personal Details Page Wireframe" />
+
+**Jiang's proposed features:**
+- Separate recipe submission page ("Submit Your Healthy Food")
+- Different login page layout with simpler structure
+- Recipe cards showing photo, method, calorie, nutrient, content
+- Meal planner with 6-month calendar view and repeat functionality
+- Personal details page for user profile management
+
+### The Problem
+
+By the time Jiang shared these wireframes, Che Lin had already:
+- Designed and implemented the three-page authentication flow (landing, login, registration)
+- Consolidated them into a single-page application
+- Aligned the implementation with the original wireframes from 12 March
+- Refined the design based on accessibility requirements
+
+Additionally, Jiang's sketches had significant quality issues:
+- **Lack of detail**: The wireframes were too rough and lacked sufficient detail for implementation
+- **Missing specifications**: No clear indication of layout dimensions, spacing, or interaction patterns
+- **Inconsistent with assessment criteria**: The designs did not address the documented requirements from personas and user stories
+
+### Attempted Resolution
+
+Che Lin attempted to discuss the issues with Jiang, explaining that:
+- The proposed design did not align with the assessment rubric requirements
+- The wireframes lacked the detail needed for professional implementation
+- Starting over would jeopardize the project timeline
+
+Jiang responded by asking Che Lin to provide evidence from the assessment criteria. Che Lin spent the evening compiling the relevant sections from the assignment brief and marking rubric to demonstrate how the existing design met the requirements while the proposed changes did not.
+
+**No response was received from Jiang after the documentation was provided.**
+
+### Final Decision
+
+**Decision recorded in Meeting Notes (Meeting 4 — 24 March 2025):**
+
+The team decided to proceed with Che Lin's consolidated single-page design for the following reasons:
+
+1. **Timeline**: The project was already in Week 4, and restarting with a new design would delay progress significantly
+2. **Implementation complete**: Che Lin's version was already functional and tested
+3. **Alignment with requirements**: The existing design already addressed the core user stories and persona needs documented in the assignment brief
+4. **Accessibility compliance**: Che Lin's design had been revised to meet WCAG 2.1 AA standards as required by the rubric
+5. **Professional quality**: The implemented version met the expected standard for a final deliverable
+
+**Jiang's contributions redirected:**
+
+Rather than implementing his wireframe designs, Jiang's effort was redirected to:
+- Backend API development
+- Testing and quality assurance
+- Documentation support
+
+This conflict highlighted the importance of early design coordination and clear communication of project requirements. The decision to maintain the existing implementation ensured the project stayed on track while meeting the assessment criteria.
+
+---
