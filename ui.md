@@ -10,7 +10,7 @@ On 12 March 2025, the first wireframes were created and immediately implemented 
 
 **First HTML implementation:**
 
-<img width="1468" height="839" alt="截屏2026-05-08 03 54 19" src="https://github.com/user-attachments/assets/2d3d80f3-b175-4242-aa1b-4b0a738bb06c" />
+<img width="1467" height="838" alt="截屏2026-05-08 03 54 36" src="https://github.com/user-attachments/assets/cd132abd-12a8-45c5-9065-35fedcbc84f9" />
 
 **Design decisions:**
 - NourishWell logo and branding in the top-left corner
@@ -50,7 +50,7 @@ Based on Sarah's accessibility needs and WCAG compliance requirements. The origi
 
 **First HTML implementation:**
 
-<img width="1467" height="838" alt="截屏2026-05-08 03 54 36" src="https://github.com/user-attachments/assets/cd132abd-12a8-45c5-9065-35fedcbc84f9" />
+<img width="1468" height="839" alt="截屏2026-05-08 03 54 19" src="https://github.com/user-attachments/assets/2d3d80f3-b175-4242-aa1b-4b0a738bb06c" />
 
 **Design decisions:**
 - Left sidebar displaying brand information: "Good Food, Understood" with simple icon
