@@ -4,7 +4,9 @@ The first wireframes were created to establish the basic layout and structure of
 
 ### Landing Page
 
-<img width="1274" height="886" alt="首页1简笔" src="https://github.com/user-attachments/assets/73a386a0-3ecf-47cd-b558-cda07ce2ffdc" />
+**Initial wireframe sketch:**
+
+<img src="https://github.com/user-attachments/assets/73a386a0-3ecf-47cd-b558-cda07ce2ffdc" width="700" alt="Landing Page Wireframe" />
 
 **Design decisions:**
 - NourishWell logo and branding in the top-left corner
@@ -23,8 +25,7 @@ Based on Rose and Sarah's needs — they need to quickly understand the system's
 
 **Initial wireframe sketch:**
 
-<img width="1274" height="886" alt="登录1手绘" src="https://github.com/user-attachments/assets/650da50d-edc8-427b-ad06-7218ea095ea9" />
-
+<img src="https://github.com/user-attachments/assets/650da50d-edc8-427b-ad06-7218ea095ea9" width="700" alt="Login Interface Wireframe" />
 
 **Design decisions:**
 - Left dark sidebar displaying brand information: "Good Food, Understood" with simple icon
