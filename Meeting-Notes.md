@@ -5,7 +5,7 @@
 
 ## Meeting 1 — Team Introduction & Project Overview
 
-**Date:** 19 February 2025, 18:00–20:00
+**Date:** 19 February 2026, 18:00–20:00
 **Location:** Laidlaw Library, University of Leeds — Booked Meeting Room
 **Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
 **Organised by:** Che Lin
@@ -50,7 +50,7 @@ The team agreed to hold a second meeting once all members had familiarised thems
 
 ## Meeting 2 — Task Allocation & Development Planning
 
-**Date:** 11 March 2025, 16:00–18:00
+**Date:** 11 March 2026, 16:00–18:00
 **Location:** Online (Microsoft Teams)
 **Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
 **Organised by:** Che Lin
@@ -110,7 +110,7 @@ The team reviewed the submission deadline of 8 May and the demo date of 11 May a
 
 ## Meeting 3 — Backend Progress Check
 
-**Date:** 20 March 2025, 16:00–18:00
+**Date:** 20 March 2026, 16:00–18:00
 **Location:** Online (Microsoft Teams)
 **Attendees:** Che Lin, Chin Pang Chan, Baiyi He
 **Organised by:** Che Lin
@@ -142,7 +142,7 @@ The team agreed that the backend should begin actual feature development as soon
 
 ## Meeting 4 — Frontend Design Conflict Resolution & Feature Scope
 
-**Date:** 22 March 2025, 16:00–18:00
+**Date:** 22 March 2026, 16:00–18:00
 **Location:** Online (Microsoft Teams)
 **Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
 **Organised by:** Che Lin
@@ -203,7 +203,7 @@ The team reconfirmed that Che Lin is responsible for all documentation including
 | Continue backend schema and API development | Chin Pang Chan, Baiyi He |
 ## Meeting 5 — Pre-Submission Final Check
 
-**Date:** 6 May 2025, 20:00–21:00
+**Date:** 6 May 2026, 20:00–21:00
 **Location:** Online (Microsoft Teams)
 **Attendees:** Che Lin, Tengchuan Jiang, Chin Pang Chan, Baiyi He
 **Organised by:** Che Lin
