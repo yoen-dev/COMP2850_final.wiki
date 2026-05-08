@@ -1,16 +1,16 @@
 ## Initial Wireframes and Implementation (Week 4 — 12 March 2025)
 
-On 12 March 2025, the first wireframes were created and immediately implemented in HTML. The hand-drawn sketches established the basic layout, and the initial HTML versions brought those designs to life with simple styling. After reviewing the initial implementation, the team identified accessibility issues with color contrast and revised the design on the same day.
+On 12 March 2025, the first wireframes were created and immediately implemented in HTML. The hand-drawn sketches established the basic layout, and the initial HTML versions brought those designs to life with simple styling. After reviewing the initial implementation, Che Lin identified accessibility issues with color contrast and revised the design on the same day.
 
 ### Landing Page
 
 **Initial wireframe sketch:**
 
-<img src="https://github.com/user-attachments/assets/73a386a0-3ecf-47cd-b558-cda07ce2ffdc" width="700" alt="Landing Page Wireframe" />
+<img src="https://github.com/user-attachments/assets/73a386a0-3ecf-47cd-b558-cda07ce2ffdc" width="600" alt="Landing Page Wireframe" />
 
 **First HTML implementation:**
 
-<img width="1467" height="838" alt="截屏2026-05-08 03 54 36" src="https://github.com/user-attachments/assets/cd132abd-12a8-45c5-9065-35fedcbc84f9" />
+<img src="https://github.com/user-attachments/assets/cd132abd-12a8-45c5-9065-35fedcbc84f9" width="700" alt="First HTML Landing Page" />
 
 **Design decisions:**
 - NourishWell logo and branding in the top-left corner
@@ -26,9 +26,7 @@ Based on Rose and Sarah's needs — they need to quickly understand the system's
 
 **Revised implementation (improved contrast):**
 
-<img width="1469" height="839" alt="截屏2026-05-08 03 58 12" src="https://github.com/user-attachments/assets/4fc63aa7-6c64-45a8-91dc-7eba8f92d3d5" />
-
-
+<img src="https://github.com/user-attachments/assets/4fc63aa7-6c64-45a8-91dc-7eba8f92d3d5" width="700" alt="Revised Landing Page with Better Contrast" />
 
 **Accessibility improvements:**
 - Navigation bar changed from light beige to dark teal/black for better text contrast
@@ -46,11 +44,11 @@ Based on Sarah's accessibility needs and WCAG compliance requirements. The origi
 
 **Initial wireframe sketch:**
 
-<img src="https://github.com/user-attachments/assets/650da50d-edc8-427b-ad06-7218ea095ea9" width="700" alt="Login Interface Wireframe" />
+<img src="https://github.com/user-attachments/assets/650da50d-edc8-427b-ad06-7218ea095ea9" width="600" alt="Login Interface Wireframe" />
 
 **First HTML implementation:**
 
-<img width="1468" height="839" alt="截屏2026-05-08 03 54 19" src="https://github.com/user-attachments/assets/2d3d80f3-b175-4242-aa1b-4b0a738bb06c" />
+<img src="https://github.com/user-attachments/assets/2d3d80f3-b175-4242-aa1b-4b0a738bb06c" width="700" alt="First HTML Login Page" />
 
 **Design decisions:**
 - Left sidebar displaying brand information: "Good Food, Understood" with simple icon
@@ -66,7 +64,7 @@ Simple and clear login process matching all personas' needs — quick login with
 
 **Revised implementation (improved contrast):**
 
-<img width="1469" height="839" alt="截屏2026-05-08 03 58 42" src="https://github.com/user-attachments/assets/58ab995b-2e2f-46a1-a21a-8058f8bfdc0a" />
+<img src="https://github.com/user-attachments/assets/58ab995b-2e2f-46a1-a21a-8058f8bfdc0a" width="700" alt="Revised Login Page with Better Contrast" />
 
 **Accessibility improvements:**
 - Sidebar background darkened from grey to deep teal/green
@@ -80,15 +78,16 @@ Simple and clear login process matching all personas' needs — quick login with
 Matching the landing page improvements, the login interface needed higher contrast for better accessibility. The deep teal color scheme creates a cohesive brand identity across both pages while ensuring all text remains readable for users with visual impairments.
 
 ---
+
 ## Further Refinement — Alignment with Original Vision (19 March 2025)
 
-After the initial accessibility improvements, the team revisited the original wireframe sketches and noticed the implementation had diverged from the hand-drawn concept. On 19 March, a further revision was made to better align with the original design vision.
+After the initial accessibility improvements, Che Lin revisited the original wireframe sketches and noticed the implementation had diverged from the hand-drawn concept. On 19 March, a further revision was made to better align with the original design vision.
 
 ### Landing Page — Refined Implementation
 
 **Final implementation:**
 
-<img width="1469" height="838" alt="截屏2026-05-08 04 03 11" src="https://github.com/user-attachments/assets/eed8a565-c132-4708-9fdc-ab7f305e5c41" />
+<img src="https://github.com/user-attachments/assets/eed8a565-c132-4708-9fdc-ab7f305e5c41" width="700" alt="Final Refined Landing Page" />
 
 **Key refinements:**
 - Dashboard preview cards repositioned to the right side, matching the original wireframe layout
@@ -110,24 +109,24 @@ This revision brought the implementation back in line with the original wirefram
 - **Dr. Okafor:** Professional dashboard feature visible in navigation ticker
 
 ---
+
 ## Registration Page Design and Multi-Page Integration (22 March 2025)
 
 After completing the landing page and login interface, Che Lin designed and implemented the registration page to allow new users to create accounts and select their role (subscriber or professional).
 
 ### Registration Page
 
-**Initial wireframe sketch (first draft):**
+**Subscriber registration wireframe:**
 
-<img width="2360" height="1640" alt="未命名作品" src="https://github.com/user-attachments/assets/ad8864a3-e004-441e-a67d-e0cc02bda76e" />
+<img src="https://github.com/user-attachments/assets/ad8864a3-e004-441e-a67d-e0cc02bda76e" width="600" alt="Subscriber Registration Wireframe" />
 
-This initial sketch included the Professional Licence Number field as a permanent visible field for all users.
+This sketch shows the standard registration flow for subscriber users without the professional license field.
 
-**Revised wireframe sketch:**
+**Professional registration wireframe:**
 
-<img width="1274" height="886" alt="用户注册手绘" src="https://github.com/user-attachments/assets/0443b45d-96c6-4d2a-9c80-5cbb05adc4f5" />
+<img src="https://github.com/user-attachments/assets/0443b45d-96c6-4d2a-9c80-5cbb05adc4f5" width="600" alt="Professional Registration Wireframe" />
 
-
-After reviewing the initial design, Che Lin revised the wireframe to make the Professional Licence Number field conditional — only appearing when the Professional role is selected. This kept the subscriber registration form cleaner and less intimidating.
+This sketch includes the additional Professional Licence Number field that appears when the Professional role is selected.
 
 **Design decisions:**
 - "Create your account" heading with "Who are you joining as?" subtitle
@@ -145,14 +144,13 @@ After reviewing the initial design, Che Lin revised the wireframe to make the Pr
 
 **Subscriber registration:**
 
-<img width="1469" height="839" alt="截屏2026-05-08 04 10 15" src="https://github.com/user-attachments/assets/8c8c059c-bd06-48a4-afc3-c32a31b26aa8" />
+<img src="https://github.com/user-attachments/assets/8c8c059c-bd06-48a4-afc3-c32a31b26aa8" width="700" alt="Subscriber Registration Implementation" />
 
 When the Subscriber role is selected, the form displays standard fields without the professional license requirement.
 
 **Professional registration:**
 
-<img width="1470" height="837" alt="截屏2026-05-08 04 10 38" src="https://github.com/user-attachments/assets/646e3b39-3d9f-4ae4-bed8-e704b01d2bbb" />
-
+<img src="https://github.com/user-attachments/assets/646e3b39-3d9f-4ae4-bed8-e704b01d2bbb" width="700" alt="Professional Registration Implementation" />
 
 When the Professional role is selected, an additional "Professional Licence No." field appears (e.g., NUT-2024-00123), ensuring only verified professionals can register with this role.
 
