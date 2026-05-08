@@ -281,6 +281,334 @@ Before Meeting 3 on 22 March, Che Lin created simple wireframe sketches of the s
 - Recipe card grid layout
 - Photo placeholders for each recipe
 
-These simple sketches helped the team visualize the subscriber user journey and discuss the core functionality before the design conflict with Jiang's wireframes arose later that evening.
+These simple sketches helped the team visualize the subscriber user journey 
+---
+## Additional Features and HTML Implementation (26 March 2025)
+
+Following the design decisions made in Meeting 3 on 22 March, Che Lin expanded the subscriber interface wireframes to include two additional features: Favourites and Recipe Compare.
+
+### My Favourites Wireframe
+
+<img src="https://github.com/user-attachments/assets/c6d4e675-2ab9-4b41-bd25-af4f04778dfc" width="700" alt="My Favourites Wireframe" />
+
+**Key features illustrated:**
+- Sidebar navigation updated to include "Favourites" and "Recipe Compare" options
+- Saved recipe cards with photo, name, star rating, and heart icon
+- User menu in top right (Personal details, Preferences, Log out)
+
+### Recipe Compare Wireframe
+
+<img src="https://github.com/user-attachments/assets/3ce97bc9-156a-4dd4-939d-f8d9481859fd" width="700" alt="Recipe Compare Wireframe" />
+
+**Key features illustrated:**
+- Top section: Three recipe image slots with X buttons for removal, plus a table for comparison
+- Bottom section: Bar chart comparing nutritional data (Kcal, Sugar, etc.) across selected recipes
+- Allows users to compare up to three recipes side by side before choosing which to cook
+
+**Design rationale:**
+These features directly addressed Marco's persona needs — he needed a way to save recipes he'd tried and compare options based on cost, time, and nutrition before deciding which meal to prepare.
+
+---
+
+### HTML Implementation (26 March 2025)
+
+On 26 March, Che Lin implemented all five wireframed pages in HTML, bringing the complete subscriber user journey to life.
+
+#### Record Today Page
+
+<img width="1463" height="840" alt="截屏2026-05-08 05 16 23" src="https://github.com/user-attachments/assets/b108e633-ea91-4618-b6f0-425826af5153" />
+
+**Implementation features:**
+- Daily food and exercise logging interface
+- Quick entry forms for meals and activities
+- Real-time calorie and nutrition tracking
+- Integration with dashboard data
+
+#### Recipe Page
+
+<img width="1466" height="836" alt="截屏2026-05-08 05 16 44" src="https://github.com/user-attachments/assets/d1dd65ac-c146-43c4-8a50-3f43ac0857fb" />
+
+**Implementation features:**
+- Searchable recipe grid layout
+- Recipe cards showing photo, name, preparation time, and cost
+- Filter and sort functionality
+- Integration with favourites system
+
+#### Favourites Page
+
+<img width="1470" height="840" alt="截屏2026-05-08 05 17 00" src="https://github.com/user-attachments/assets/ce9abfb3-7879-48d0-91b4-7752785ac83a" />
+
+**Implementation features:**
+- Saved recipes display with star ratings
+- Heart icon to toggle favourite status
+- Quick access to previously tried recipes
+- Responsive card layout
+
+#### Recipe Compare Page
+
+<img width="1467" height="779" alt="截屏2026-05-08 05 17 18" src="https://github.com/user-attachments/assets/5d691933-0c1c-4800-b21f-e95d89b605db" />
+
+
+**Implementation features:**
+- Side-by-side comparison of up to three recipes
+- Nutritional data table
+- Bar chart visualization for easy comparison
+- Add/remove recipe functionality
+
+#### Meal Planner Page
+
+<img width="1470" height="781" alt="截屏2026-05-08 05 17 34" src="https://github.com/user-attachments/assets/1c0f4349-fa48-4650-a9c9-eb634e13ae39" />
+
+**Implementation features:**
+- Weekly meal planning interface
+- Breakfast, lunch, dinner slots for each day
+- Drag-and-drop functionality (planned)
+- Calorie budget tracking per day
+
+**Overall implementation:**
+These five HTML pages established the complete subscriber user journey and provided a foundation for backend integration in the following weeks. The consistent sidebar navigation and user menu created a cohesive experience across all pages.
+
+---
+## Frontend Development Completion (26 March - 15 April 2025)
+
+After completing the initial subscriber interface on 26 March, Che Lin continued frontend development, adding the professional dashboard, help centres for both user types, and onboarding flows for new users. All frontend work was completed by 15 April.
+
+### Professional Dashboard
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品" src="https://github.com/user-attachments/assets/0a93acbf-ba0a-4cc1-903c-9a405c8ca491" />
+
+**Key features illustrated:**
+- Client list with status indicators
+- Search functionality
+- Client metrics overview
+- Quick access buttons
+
+**HTML Implementation:**
+
+<img width="1467" height="838" alt="截屏2026-05-08 05 34 28" src="https://github.com/user-attachments/assets/f7f295b9-19b7-4f8f-b07d-3b01edc5f437" />
+
+**Implementation features:**
+- Client list showing goal, average kcal, protein, exercise frequency, and status
+- Status indicators: "Low protein", "On track", "Missed 3 days", "Review due"
+- Search bar for finding specific clients
+- Color-coded alerts for at-risk clients
+- Messages pending, appointments today, and needs attention summary cards
+
+---
+
+### Client Detail Page
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 2" src="https://github.com/user-attachments/assets/b4d843db-d6c2-4810-94d1-adf3e72deacd" />
+
+**Key features illustrated:**
+- Client profile information
+- Data analysis tabs (Data Analysis, Messages, Fitness Plan, Appointments)
+- Health metrics display
+- Action buttons (Message, Edit Plan)
+
+**HTML Implementation:**
+
+<img width="1468" height="838" alt="截屏2026-05-08 05 35 22" src="https://github.com/user-attachments/assets/f1cd1448-cfe5-4dd4-8537-95945e48de30" />
+
+**Implementation features:**
+- Client header with key stats (62kg, 165cm, Weight loss goal, Age 29)
+- Tab navigation for different data views
+- Avg daily kcal, protein, exercise days, and log streak cards
+- BMI & Body Metrics with "Healthy" indicator
+- Macro Distribution bar charts (Carbs, Protein, Fat, Sugar vs targets)
+- Calorie Intake 30-day chart
+- Exercise Frequency weekly bar chart
+- Switch to User View button for professionals to preview client experience
+
+---
+
+### Client Messages Tab
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 3" src="https://github.com/user-attachments/assets/0addcf46-c59f-436c-b640-a109a0b6b85a" />
+
+**Key features illustrated:**
+- Chat interface with message bubbles
+- Quick suggestion buttons
+- Message history
+- Text input area
+
+**HTML Implementation:**
+
+<img width="1466" height="836" alt="截屏2026-05-08 06 01 53" src="https://github.com/user-attachments/assets/b43d77b7-5eac-4565-9037-772a6a6ebb53" />
+
+**Implementation features:**
+- Private chat channel between professional and client
+- Quick suggestion buttons: "Great progress", "Protein reminder", "Check-in reminder", "Plan updated"
+- Message history with timestamps showing conversation flow
+- Real-time messaging interface
+- Text input area with Send button
+
+---
+
+### Client Fitness Plan Tab
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 5" src="https://github.com/user-attachments/assets/10486c50-5745-4e13-8061-1c7653a0e52a" />
+
+**Key features illustrated:**
+- Weekly meal plan layout
+- Training schedule grid
+- Daily targets display
+- Pro notes section
+
+**HTML Implementation:**
+
+<img width="1466" height="826" alt="截屏2026-05-08 06 04 16" src="https://github.com/user-attachments/assets/97a40538-05c7-46de-b3b1-0eced5ba031f" />
+
+**Implementation features:**
+- Weekly Meal Plan section with daily meals (MON-SUN): Oats+banana, Chicken salad, Grilled salmon, etc.
+- Training Schedule section with weekly workouts: Rest, HIIT 45min, Yoga 30min, Strength Upper/Lower, Cardio 40min
+- Daily targets display: 2400 kcal, 120g protein, 240g carbs, 65g fat
+- Pro Notes section with editable professional feedback
+- Edit Plan buttons for customizing both meal and training schedules
+
+---
+
+### Client Appointments Tab
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 4" src="https://github.com/user-attachments/assets/986c2982-31d5-456c-8ba5-3d2b59744dcc" />
+
+**Key features illustrated:**
+- Upcoming appointments list
+- Session history
+- Book appointment button
+- Appointment cards with status
+
+**HTML Implementation:**
+
+<img width="1470" height="840" alt="截屏2026-05-08 06 03 27" src="https://github.com/user-attachments/assets/ab7f51b1-3447-4d71-bbde-b328f167af8a" />
+
+**Implementation features:**
+- Upcoming Appointments section showing scheduled sessions with time, client name, type, and status (Confirmed/Pending)
+- Session History showing past appointments: 29 Mar Check-in (On track), 22 Mar Plan Review (Updated macros), 15 Mar Initial Assessment
+- Book New Appointment button for scheduling future sessions
+- X button on each appointment card for cancellation
+
+---
+### Professional Help Centre
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 6" src="https://github.com/user-attachments/assets/2a914efc-bdb7-4924-aadb-57a2b8e827b5" />
+
+**Key features illustrated:**
+- Search functionality
+- Category filters
+- FAQ accordion
+
+**HTML Implementation:**
+
+<img width="1469" height="838" alt="截屏2026-05-08 05 36 05" src="https://github.com/user-attachments/assets/8f8d85df-9143-4fd8-bb18-266004c5f297" />
+
+**Implementation features:**
+- "Pro Q&A" branded heading
+- Search bar for questions
+- Category filters: All, Client Management, Analytics, Messaging, Plans & Appointments, Account
+- Collapsible FAQ items organized by category
+- Questions include: "How do I view a client's dashboard?", "How do I search for a specific client?", "How do I update a client's status?", "What does the overall health score mean?"
+
+---
+
+### Subscriber Help Centre
+
+**Wireframe:**
+
+<img width="2360" height="1640" alt="未命名作品 7" src="https://github.com/user-attachments/assets/deae976e-35f4-4c99-a5b1-aa970f49b266" />
+
+**Key features illustrated:**
+- Search functionality
+- Category filters
+- FAQ accordion
+
+**HTML Implementation:**
+
+<img width="1468" height="839" alt="截屏2026-05-08 05 36 24" src="https://github.com/user-attachments/assets/d8563804-bb78-4676-974e-7d9d98585f32" />
+
+**Implementation features:**
+- "How can we help you?" branded heading
+- Search bar for questions
+- Category filters: All, Getting Started
+
+, Food Diary, Recipes, Nutrition, Account
+- Collapsible FAQ items organized by category
+- Questions include: "How do I set up my profile for the first time?", "What is my daily calorie target based on?", "Can I switch between subscriber and professional mode?"
+
+---
+
+### Subscriber Onboarding Flow
+
+**Wireframe:**
+
+[在这里拖拽 用户新手引导手绘草图]
+
+**Key features illustrated:**
+- Step-by-step profile setup for subscribers
+- Body metrics input (height, weight, age)
+- Activity level selection
+- Goal selection (weight loss/gain/maintain)
+- Target calculation explanation
+
+**HTML Implementation:**
+
+[在这里拖拽 用户新手引导HTML截图]
+
+**Implementation features:**
+- Welcome screen for new subscribers
+- Multi-step form collecting: height, weight, age, activity level, goal
+- Automatic BMI, BMR, and TDEE calculation
+- Personalized calorie and macro targets
+- Smooth transition to subscriber dashboard after completion
+
+---
+
+### Professional Onboarding Flow
+
+**Wireframe:**
+
+[在这里拖拽 专家新手引导手绘草图]
+
+**Key features illustrated:**
+- Step-by-step setup for health professionals
+- Professional credentials verification
+- Practice information input
+- Client management preferences
+
+**HTML Implementation:**
+
+[在这里拖拽 专家新手引导HTML截图]
+
+**Implementation features:**
+- Welcome screen for new professionals
+- Professional license verification
+- Practice details collection
+- Client management settings configuration
+- Introduction to professional dashboard features
+- Smooth transition to professional dashboard after completion
+
+---
+
+**Overall frontend completion:**
+
+By 15 April 2025, Che Lin had completed the entire frontend interface for NourishWell, including:
+- Subscriber interface (5 main pages)
+- Professional interface (dashboard and client management)
+- Help centres for both user types
+- Onboarding flows for subscribers and professionals
+
+This comprehensive frontend foundation was ready for backend integration in the following weeks.
 
 ---
