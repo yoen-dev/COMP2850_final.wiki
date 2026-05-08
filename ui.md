@@ -185,6 +185,7 @@ After Che Lin had successfully consolidated the three-page design into a single 
 On the evening of 22 March, Tengchuan Jiang shared a set of hand-drawn wireframes in the team group chat proposing a different design direction:
 
 **Jiang's proposed wireframes:**
+
 <img src="https://github.com/user-attachments/assets/069da719-1cf3-4c37-bec1-14e72107ee2c" width="700" alt="Jiang's Recipe Page Wireframe" />
 
 <img src="https://github.com/user-attachments/assets/ece4058c-747b-42ef-80fc-2bf3b3ef18ab" width="700" alt="Jiang's Login Page Wireframe" />
@@ -198,6 +199,7 @@ On the evening of 22 March, Tengchuan Jiang shared a set of hand-drawn wireframe
 <img src="https://github.com/user-attachments/assets/55cab491-a1d2-481b-ac49-05ef091b95fe" width="700" alt="Jiang's Recipe Card Layout - Version 2" />
 
 <img src="https://github.com/user-attachments/assets/adf75d1c-4da5-4d6f-a5e7-299ecd8030e9" width="700" alt="Jiang's Personal Details Page Wireframe" />
+
 **Jiang's proposed features:**
 - Separate recipe submission page ("Submit Your Healthy Food")
 - Different login page layout with simpler structure
@@ -220,15 +222,17 @@ Additionally, Jiang's sketches had significant quality issues:
 
 ### Attempted Resolution
 
-Che Lin attempted to discuss the issues with Jiang, explaining that:
-- The proposed design did not align with the assessment rubric requirements
-- The wireframes lacked the detail needed for professional implementation
-- Starting over would jeopardize the project timeline
+Che Lin attempted to discuss the issues with Jiang in the team chat on the evening of 22 March 2025.
 
-Jiang responded by asking Che Lin to provide evidence from the assessment criteria. Che Lin spent the evening compiling the relevant sections from the assignment brief and marking rubric to demonstrate how the existing design met the requirements while the proposed changes did not.
+**Key points from the discussion:**
 
-**No response was received from Jiang after the documentation was provided.**
+- Che Lin questioned the quality and feasibility of Jiang's rough wireframes
+- Che Lin pointed out that the design lacked professional detail and did not align with the project's requirements
+- Jiang defended his approach, claiming it followed common web patterns
+- When challenged, Jiang asked Che Lin to provide specific evidence from the assessment criteria showing why his design didn't meet the requirements
+- Che Lin spent the evening (from 22 March into early 23 March) compiling the relevant sections from the assignment brief and marking rubric, demonstrating how the existing implementation met the required standards while Jiang's proposed redesign did not
 
+**No response was received from Jiang after the assessment criteria documentation was provided (02:40, 23 March 2025).**
 ### Final Decision
 
 **Decision recorded in Meeting Notes (Meeting 4 — 24 March 2025):**
@@ -241,13 +245,5 @@ The team decided to proceed with Che Lin's consolidated single-page design for t
 4. **Accessibility compliance**: Che Lin's design had been revised to meet WCAG 2.1 AA standards as required by the rubric
 5. **Professional quality**: The implemented version met the expected standard for a final deliverable
 
-**Jiang's contributions redirected:**
-
-Rather than implementing his wireframe designs, Jiang's effort was redirected to:
-- Backend API development
-- Testing and quality assurance
-- Documentation support
-
-This conflict highlighted the importance of early design coordination and clear communication of project requirements. The decision to maintain the existing implementation ensured the project stayed on track while meeting the assessment criteria.
 
 ---
