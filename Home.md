@@ -29,8 +29,8 @@ This Wiki records the main documentation for the project, including planning wor
 ### Project Management
 - [Meeting Notes](Meeting-Notes)
 - [Retrospectives](Retrospectives)
+- [Git Conventions](Git-Conventions)
 - [Database and Class Diagrams](Database-and-Class-Diagrams)
-
 ## Team Members
 
 Our team has four members:
