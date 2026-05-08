@@ -553,7 +553,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-[在这里拖拽 用户新手引导手绘草图]
+<img width="2360" height="1640" alt="未命名作品 8" src="https://github.com/user-attachments/assets/b932a63b-3beb-49d4-b4c0-b74a21382628" />
 
 **Key features illustrated:**
 - Step-by-step profile setup for subscribers
@@ -564,7 +564,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-[在这里拖拽 用户新手引导HTML截图]
+<img width="1464" height="828" alt="截屏2026-05-08 06 13 25" src="https://github.com/user-attachments/assets/9475024b-946b-41d3-ad97-c714185f4b38" />
 
 **Implementation features:**
 - Welcome screen for new subscribers
@@ -579,7 +579,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **Wireframe:**
 
-[在这里拖拽 专家新手引导手绘草图]
+<img width="2360" height="1640" alt="未命名作品 9" src="https://github.com/user-attachments/assets/9182a99c-2841-4be5-b874-17b5769acc3c" />
 
 **Key features illustrated:**
 - Step-by-step setup for health professionals
@@ -589,7 +589,7 @@ After completing the initial subscriber interface on 26 March, Che Lin continued
 
 **HTML Implementation:**
 
-[在这里拖拽 专家新手引导HTML截图]
+<img width="1470" height="829" alt="截屏2026-05-08 06 19 55" src="https://github.com/user-attachments/assets/dca9ecb5-dd04-417e-aba6-ab721bf9fd2f" />
 
 **Implementation features:**
 - Welcome screen for new professionals
